@@ -34,16 +34,14 @@ Covers the app already knows get their rating as soon as they appear, even after
 ## How it works
 
 ```mermaid
-flowchart LR
-    A[Screen capture] --> B[Find the covers<br>in the focused row]
-    B --> C{Cover<br>known?}
-    C -- yes --> H[Draw badge]
-    C -- no --> D[ML Kit OCR]
+flowchart TD
+    A[Find the covers in the focused row] --> B{Cover known?}
+    B -- yes --> H[Draw badge]
+    B -- no --> D[ML Kit]
     D -- no title --> E[RapidOCR]
-    E -- no title --> F[Gemini]
-    D -- several films --> F
-    E -- several films --> F
-    D -- title --> G[IMDb rating]
+    D -- several films --> F[Gemini]
+    E -- no title or several films --> F
+    D -- title --> G[Look up the IMDb rating]
     E -- title --> G
     F -- title --> G
     G --> H
