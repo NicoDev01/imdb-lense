@@ -1,0 +1,22 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositories {
+        google()
+        mavenCentral()
+        // RapidOCR for Android is published only as a GitHub release asset
+        ivy {
+            url = 'https://github.com/RapidAI/RapidOcrAndroidOnnx/releases/download'
+            patternLayout { artifact '[revision]/[module]-[revision]-release.[ext]' }
+            metadataSources { artifact() }
+            content { includeModule('RapidAI', 'OcrLibrary') }
+        }
+    }
+}
+rootProject.name = 'imdb-lense'
+include ':app'

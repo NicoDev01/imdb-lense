@@ -1,0 +1,1180 @@
+[
+ {
+  "file": "serien_03.png",
+  "index": 1,
+  "img": "crops/serien_03_1.jpg",
+  "truth": "tv/250307",
+  "pipeline": null,
+  "guess": false,
+  "kind": "tv",
+  "answer": {
+   "title": "The Pitt",
+   "original_title": "The Pitt",
+   "year": 2025,
+   "type": "tv",
+   "certain": true
+  },
+  "ms": 870,
+  "tokens": 1172,
+  "out_tokens": 48
+ },
+ {
+  "file": "serien_04.png",
+  "index": 2,
+  "img": "crops/serien_04_2.jpg",
+  "truth": "tv/105",
+  "pipeline": "tv/105",
+  "guess": true,
+  "kind": "tv",
+  "answer": {
+   "title": "Sex and the City",
+   "original_title": "Sex and the City",
+   "year": 1998,
+   "type": "tv",
+   "certain": true
+  },
+  "ms": 1285,
+  "tokens": 1172,
+  "out_tokens": 52
+ },
+ {
+  "file": "serien_06.png",
+  "index": 2,
+  "img": "crops/serien_06_2.jpg",
+  "truth": "tv/42282",
+  "pipeline": null,
+  "guess": false,
+  "kind": "tv",
+  "answer": {
+   "title": "Girls",
+   "original_title": "Girls",
+   "year": 2012,
+   "type": "tv",
+   "certain": true
+  },
+  "ms": 923,
+  "tokens": 1172,
+  "out_tokens": 46
+ },
+ {
+  "file": "serien_06.png",
+  "index": 4,
+  "img": "crops/serien_06_4.jpg",
+  "truth": "tv/60625",
+  "pipeline": null,
+  "guess": false,
+  "kind": "tv",
+  "answer": {
+   "title": "Rick and Morty",
+   "original_title": "Rick and Morty",
+   "year": 2013,
+   "type": "tv",
+   "certain": true
+  },
+  "ms": 1442,
+  "tokens": 1172,
+  "out_tokens": 50
+ },
+ {
+  "file": "serien_07.png",
+  "index": 1,
+  "img": "crops/serien_07_1.jpg",
+  "truth": "tv/2673",
+  "pipeline": null,
+  "guess": false,
+  "kind": "tv",
+  "answer": {
+   "title": "O.C., California",
+   "original_title": "The O.C.",
+   "year": 2003,
+   "type": "tv",
+   "certain": true
+  },
+  "ms": 1594,
+  "tokens": 1172,
+  "out_tokens": 53
+ },
+ {
+  "file": "serien_09.png",
+  "index": 0,
+  "img": "crops/serien_09_0.jpg",
+  "truth": "tv/100088",
+  "pipeline": null,
+  "guess": false,
+  "kind": "tv",
+  "answer": {
+   "title": "The Last of Us",
+   "original_title": "The Last of Us",
+   "year": 2023,
+   "type": "tv",
+   "certain": true
+  },
+  "ms": 3106,
+  "tokens": 1172,
+  "out_tokens": 52
+ },
+ {
+  "file": "serien_09.png",
+  "index": 1,
+  "img": "crops/serien_09_1.jpg",
+  "truth": "tv/1891",
+  "pipeline": null,
+  "guess": false,
+  "kind": "tv",
+  "answer": {
+   "title": "Rom",
+   "original_title": "Rome",
+   "year": 2005,
+   "type": "tv",
+   "certain": true
+  },
+  "ms": 1226,
+  "tokens": 1172,
+  "out_tokens": 46
+ },
+ {
+  "file": "serien_11.png",
+  "index": 0,
+  "img": "crops/serien_11_0.jpg",
+  "truth": "tv/1395",
+  "pipeline": "tv/95249",
+  "guess": true,
+  "kind": "tv",
+  "answer": {
+   "title": "Gossip Girl",
+   "original_title": "Gossip Girl",
+   "year": 2007,
+   "type": "tv",
+   "certain": true
+  },
+  "ms": 1858,
+  "tokens": 1172,
+  "out_tokens": 50
+ },
+ {
+  "file": "serien_12.png",
+  "index": 2,
+  "img": "crops/serien_12_2.jpg",
+  "truth": "tv/116450",
+  "pipeline": null,
+  "guess": false,
+  "kind": "tv",
+  "answer": {
+   "title": "And Just Like That...",
+   "original_title": "And Just Like That...",
+   "year": 2021,
+   "type": "tv",
+   "certain": true
+  },
+  "ms": 841,
+  "tokens": 1172,
+  "out_tokens": 52
+ },
+ {
+  "file": "serien_16.png",
+  "index": 2,
+  "img": "crops/serien_16_2.jpg",
+  "truth": "tv/2612",
+  "pipeline": null,
+  "guess": false,
+  "kind": "tv",
+  "answer": {
+   "title": "Fang des Lebens – Der gefährlichste Job Alaskas",
+   "original_title": "Deadliest Catch",
+   "year": 2005,
+   "type": "tv",
+   "certain": true
+  },
+  "ms": 1038,
+  "tokens": 1172,
+  "out_tokens": 59
+ },
+ {
+  "file": "serien_17.png",
+  "index": 0,
+  "img": "crops/serien_17_0.jpg",
+  "truth": "tv/95249",
+  "pipeline": "tv/95249",
+  "guess": true,
+  "kind": "tv",
+  "answer": {
+   "title": "Gossip Girl",
+   "original_title": "Gossip Girl",
+   "year": 2021,
+   "type": "tv",
+   "certain": true
+  },
+  "ms": 976,
+  "tokens": 1172,
+  "out_tokens": 50
+ },
+ {
+  "file": "serien_19.png",
+  "index": 0,
+  "img": "crops/serien_19_0.jpg",
+  "truth": null,
+  "pipeline": null,
+  "guess": false,
+  "kind": "tv",
+  "answer": {
+   "title": "Making of The Last of Us",
+   "original_title": "Making of The Last of Us",
+   "year": 2023,
+   "type": "tv",
+   "certain": true
+  },
+  "ms": 847,
+  "tokens": 1172,
+  "out_tokens": 56
+ },
+ {
+  "file": "serien_21.png",
+  "index": 1,
+  "img": "crops/serien_21_1.jpg",
+  "truth": null,
+  "pipeline": null,
+  "guess": false,
+  "kind": "tv",
+  "answer": {
+   "title": "Faking It: Michael Jackson",
+   "original_title": "Faking It: Michael Jackson",
+   "year": 2017,
+   "type": "tv",
+   "certain": true
+  },
+  "ms": 972,
+  "tokens": 1172,
+  "out_tokens": 56
+ },
+ {
+  "file": "serien_21.png",
+  "index": 4,
+  "img": "crops/serien_21_4.jpg",
+  "truth": null,
+  "pipeline": null,
+  "guess": false,
+  "kind": "tv",
+  "answer": {
+   "title": "Der Mordfall JonBenét",
+   "original_title": "The Case of: JonBenét Ramsey",
+   "year": 2016,
+   "type": "tv",
+   "certain": true
+  },
+  "ms": 916,
+  "tokens": 1172,
+  "out_tokens": 58
+ },
+ {
+  "file": "filme_04.png",
+  "index": 2,
+  "img": "crops/filme_04_2.png",
+  "truth": "movie/933249",
+  "pipeline": null,
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "Icahn: Der rastlose Milliardär",
+   "original_title": "Icahn: The Restless Billionaire",
+   "year": 2022,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 1329,
+  "tokens": 1145,
+  "out_tokens": 61
+ },
+ {
+  "file": "filme_06.png",
+  "index": 1,
+  "img": "crops/filme_06_1.png",
+  "truth": "movie/414906",
+  "pipeline": null,
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "The Batman",
+   "original_title": "The Batman",
+   "year": 2022,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 2191,
+  "tokens": 1145,
+  "out_tokens": 48
+ },
+ {
+  "file": "filme_06.png",
+  "index": 4,
+  "img": "crops/filme_06_4.png",
+  "truth": "movie/1081003",
+  "pipeline": "movie/1081003",
+  "guess": true,
+  "kind": "movie",
+  "answer": {
+   "title": "Supergirl",
+   "original_title": "Supergirl",
+   "year": 2026,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 2236,
+  "tokens": 1145,
+  "out_tokens": 48
+ },
+ {
+  "file": "filme_07.png",
+  "index": 2,
+  "img": "crops/filme_07_2.png",
+  "truth": "movie/252",
+  "pipeline": "movie/118",
+  "guess": true,
+  "kind": "movie",
+  "answer": {
+   "title": "Charlie und die Schokoladenfabrik",
+   "original_title": "Willy Wonka & the Chocolate Factory",
+   "year": 1971,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 1007,
+  "tokens": 1145,
+  "out_tokens": 59
+ },
+ {
+  "file": "filme_11.png",
+  "index": 2,
+  "img": "crops/filme_11_2.png",
+  "truth": "movie/6968",
+  "pipeline": null,
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "Der Baader Meinhof Komplex",
+   "original_title": "Der Baader Meinhof Komplex",
+   "year": 2008,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 961,
+  "tokens": 1145,
+  "out_tokens": 60
+ },
+ {
+  "file": "filme_14.png",
+  "index": 0,
+  "img": "crops/filme_14_0.png",
+  "truth": null,
+  "pipeline": null,
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "Faking It: Michael Jackson",
+   "original_title": "Faking It: Michael Jackson",
+   "year": 2017,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 1527,
+  "tokens": 1145,
+  "out_tokens": 56
+ },
+ {
+  "file": "filme_14.png",
+  "index": 1,
+  "img": "crops/filme_14_1.png",
+  "truth": null,
+  "pipeline": null,
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "Faking It: Der Fall Caroline Crouch",
+   "original_title": "Faking It: The Caroline Crouch Case",
+   "year": 2022,
+   "type": "tv",
+   "certain": true
+  },
+  "ms": 1179,
+  "tokens": 1145,
+  "out_tokens": 60
+ },
+ {
+  "file": "filme_14.png",
+  "index": 3,
+  "img": "crops/filme_14_3.png",
+  "truth": "movie/1356410",
+  "pipeline": null,
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "Faking It: Andrew Tate",
+   "original_title": "Faking It: Andrew Tate",
+   "year": 2023,
+   "type": "tv",
+   "certain": true
+  },
+  "ms": 749,
+  "tokens": 1145,
+  "out_tokens": 56
+ },
+ {
+  "file": "filme_14.png",
+  "index": 4,
+  "img": "crops/filme_14_4.png",
+  "truth": null,
+  "pipeline": null,
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "Faking It: Der Fall Gabby Petito",
+   "original_title": "Faking It: The Gabby Petito Story",
+   "year": 2022,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 1014,
+  "tokens": 1145,
+  "out_tokens": 62
+ },
+ {
+  "file": "filme_16.png",
+  "index": 2,
+  "img": "crops/filme_16_2.png",
+  "truth": "movie/6435",
+  "pipeline": null,
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "Zauberhafte Schwestern",
+   "original_title": "Practical Magic",
+   "year": 1998,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 1130,
+  "tokens": 1145,
+  "out_tokens": 51
+ },
+ {
+  "file": "filme_19.png",
+  "index": 2,
+  "img": "crops/filme_19_2.png",
+  "truth": "movie/6435",
+  "pipeline": null,
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "Zauberhafte Schwestern",
+   "original_title": "Practical Magic",
+   "year": 1998,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 1222,
+  "tokens": 1145,
+  "out_tokens": 51
+ },
+ {
+  "file": "serien_10.png",
+  "index": 1,
+  "img": "crops/serien_10_1.jpg",
+  "truth": "tv/310133",
+  "pipeline": "tv/310133",
+  "guess": false,
+  "kind": "tv",
+  "answer": {
+   "title": "4 Blocks",
+   "original_title": "4 Blocks",
+   "year": 2017,
+   "type": "tv",
+   "certain": true
+  },
+  "ms": 1017,
+  "tokens": 1172,
+  "out_tokens": 48
+ },
+ {
+  "file": "filme_11.png",
+  "index": 4,
+  "img": "crops/filme_11_4.png",
+  "truth": "movie/401905",
+  "pipeline": "movie/401905",
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "Fahrenheit 451",
+   "original_title": "Fahrenheit 451",
+   "year": 2018,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 1194,
+  "tokens": 1145,
+  "out_tokens": 56
+ },
+ {
+  "file": "serien_05.png",
+  "index": 0,
+  "img": "crops/serien_05_0.jpg",
+  "truth": "tv/330784",
+  "pipeline": "tv/330784",
+  "guess": false,
+  "kind": "tv",
+  "answer": {
+   "title": "Kaffee mit Salz",
+   "original_title": "Tuzlu Kahve",
+   "year": 2023,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 1560,
+  "tokens": 1165,
+  "out_tokens": 53
+ },
+ {
+  "file": "serien_17.png",
+  "index": 1,
+  "img": "crops/serien_17_1.jpg",
+  "truth": "tv/62704",
+  "pipeline": "tv/62704",
+  "guess": false,
+  "kind": "tv",
+  "answer": {
+   "title": "ballers",
+   "original_title": "Ballers",
+   "year": 2015,
+   "type": "tv",
+   "certain": true
+  },
+  "ms": 1074,
+  "tokens": 1172,
+  "out_tokens": 48
+ },
+ {
+  "file": "serien_09.png",
+  "index": 2,
+  "img": "crops/serien_09_2.jpg",
+  "truth": "tv/90812",
+  "pipeline": "tv/90812",
+  "guess": false,
+  "kind": "tv",
+  "answer": {
+   "title": "Industry",
+   "original_title": "Industry",
+   "year": 2020,
+   "type": "tv",
+   "certain": true
+  },
+  "ms": 2387,
+  "tokens": 1172,
+  "out_tokens": 46
+ },
+ {
+  "file": "filme_07.png",
+  "index": 4,
+  "img": "crops/filme_07_4.png",
+  "truth": "movie/9340",
+  "pipeline": "movie/9340",
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "die GOONies",
+   "original_title": "The Goonies",
+   "year": 1985,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 2055,
+  "tokens": 1145,
+  "out_tokens": 51
+ },
+ {
+  "file": "filme_05.png",
+  "index": 0,
+  "img": "crops/filme_05_0.png",
+  "truth": "movie/1547",
+  "pipeline": "movie/1547",
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "The Lost Boys",
+   "original_title": "The Lost Boys",
+   "year": 1987,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 1922,
+  "tokens": 1145,
+  "out_tokens": 50
+ },
+ {
+  "file": "filme_06.png",
+  "index": 0,
+  "img": "crops/filme_06_0.png",
+  "truth": "movie/561",
+  "pipeline": "movie/561",
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "Constantine",
+   "original_title": "Constantine",
+   "year": 2005,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 863,
+  "tokens": 1145,
+  "out_tokens": 48
+ },
+ {
+  "file": "filme_01.png",
+  "index": 1,
+  "img": "crops/filme_01_1.png",
+  "truth": "movie/37799",
+  "pipeline": "movie/37799",
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "The Social Network",
+   "original_title": "The Social Network",
+   "year": 2010,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 916,
+  "tokens": 1145,
+  "out_tokens": 50
+ },
+ {
+  "file": "serien_14.png",
+  "index": 2,
+  "img": "crops/serien_14_2.jpg",
+  "truth": "tv/1621",
+  "pipeline": "tv/1621",
+  "guess": false,
+  "kind": "tv",
+  "answer": {
+   "title": "Boardwalk Empire",
+   "original_title": "Boardwalk Empire",
+   "year": 2010,
+   "type": "tv",
+   "certain": true
+  },
+  "ms": 680,
+  "tokens": 1172,
+  "out_tokens": 50
+ },
+ {
+  "file": "serien_07.png",
+  "index": 4,
+  "img": "crops/serien_07_4.jpg",
+  "truth": "tv/5920",
+  "pipeline": "tv/5920",
+  "guess": false,
+  "kind": "tv",
+  "answer": {
+   "title": "The Mentalist",
+   "original_title": "The Mentalist",
+   "year": 2008,
+   "type": "tv",
+   "certain": true
+  },
+  "ms": 876,
+  "tokens": 1172,
+  "out_tokens": 50
+ },
+ {
+  "file": "filme_07.png",
+  "index": 1,
+  "img": "crops/filme_07_1.png",
+  "truth": "movie/8844",
+  "pipeline": "movie/8844",
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "Jumanji",
+   "original_title": "Jumanji",
+   "year": 1995,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 3483,
+  "tokens": 1145,
+  "out_tokens": 50
+ },
+ {
+  "file": "serien_02.png",
+  "index": 0,
+  "img": "crops/serien_02_0.jpg",
+  "truth": "tv/72748",
+  "pipeline": "tv/72748",
+  "guess": false,
+  "kind": "tv",
+  "answer": {
+   "title": "Strike: Das strömende Grab",
+   "original_title": "Strike: The Running Grave",
+   "year": 2023,
+   "type": "tv",
+   "certain": true
+  },
+  "ms": 2149,
+  "tokens": 1145,
+  "out_tokens": 56
+ },
+ {
+  "file": "filme_01.png",
+  "index": 3,
+  "img": "crops/filme_01_3.png",
+  "truth": "movie/616",
+  "pipeline": "movie/616",
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "Last Samurai",
+   "original_title": "The Last Samurai",
+   "year": 2003,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 848,
+  "tokens": 1145,
+  "out_tokens": 49
+ },
+ {
+  "file": "filme_03.png",
+  "index": 4,
+  "img": "crops/filme_03_4.png",
+  "truth": "movie/807",
+  "pipeline": "movie/807",
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "Sieben",
+   "original_title": "Se7en",
+   "year": 1995,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 867,
+  "tokens": 1145,
+  "out_tokens": 49
+ },
+ {
+  "file": "filme_16.png",
+  "index": 4,
+  "img": "crops/filme_16_4.png",
+  "truth": "movie/4348",
+  "pipeline": "movie/4348",
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "Stolz und Vorurteil",
+   "original_title": "Pride & Prejudice",
+   "year": 2005,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 1045,
+  "tokens": 1145,
+  "out_tokens": 53
+ },
+ {
+  "file": "filme_13.png",
+  "index": 1,
+  "img": "crops/filme_13_1.jpg",
+  "truth": "movie/120",
+  "pipeline": "movie/120",
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "Der Herr der Ringe: Die Gefährten",
+   "original_title": "The Lord of the Rings: The Fellowship of the Ring",
+   "year": 2001,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 927,
+  "tokens": 1165,
+  "out_tokens": 65
+ },
+ {
+  "file": "filme_04.png",
+  "index": 4,
+  "img": "crops/filme_04_4.png",
+  "truth": "movie/493100",
+  "pipeline": "movie/493100",
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "Robin Williams: Come Inside My Mind",
+   "original_title": "Robin Williams: Come Inside My Mind",
+   "year": 2018,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 1121,
+  "tokens": 1145,
+  "out_tokens": 58
+ },
+ {
+  "file": "serien_17.png",
+  "index": 4,
+  "img": "crops/serien_17_4.jpg",
+  "truth": "tv/61014",
+  "pipeline": "tv/61014",
+  "guess": false,
+  "kind": "tv",
+  "answer": {
+   "title": "The Knick",
+   "original_title": "The Knick",
+   "year": 2014,
+   "type": "tv",
+   "certain": true
+  },
+  "ms": 886,
+  "tokens": 1172,
+  "out_tokens": 50
+ },
+ {
+  "file": "serien_15.png",
+  "index": 2,
+  "img": "crops/serien_15_2.jpg",
+  "truth": "tv/71728",
+  "pipeline": "tv/71728",
+  "guess": false,
+  "kind": "tv",
+  "answer": {
+   "title": "Young Sheldon",
+   "original_title": "Young Sheldon",
+   "year": 2017,
+   "type": "tv",
+   "certain": true
+  },
+  "ms": 1048,
+  "tokens": 1172,
+  "out_tokens": 48
+ },
+ {
+  "file": "serien_08.png",
+  "index": 1,
+  "img": "crops/serien_08_1.jpg",
+  "truth": "tv/271053",
+  "pipeline": "tv/271053",
+  "guess": false,
+  "kind": "tv",
+  "answer": {
+   "title": "Love Life",
+   "original_title": "Love Life",
+   "year": 2020,
+   "type": "tv",
+   "certain": true
+  },
+  "ms": 642,
+  "tokens": 1172,
+  "out_tokens": 48
+ },
+ {
+  "file": "serien_20.png",
+  "index": 3,
+  "img": "crops/serien_20_3.jpg",
+  "truth": "tv/202284",
+  "pipeline": "tv/202284",
+  "guess": false,
+  "kind": "tv",
+  "answer": {
+   "title": "Ninja Kamui",
+   "original_title": "Ninja Kamui",
+   "year": 2024,
+   "type": "tv",
+   "certain": true
+  },
+  "ms": 773,
+  "tokens": 1172,
+  "out_tokens": 50
+ },
+ {
+  "file": "filme_17.png",
+  "index": 2,
+  "img": "crops/filme_17_2.png",
+  "truth": "movie/289",
+  "pipeline": "movie/289",
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "Casablanca",
+   "original_title": "Casablanca",
+   "year": 1942,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 1034,
+  "tokens": 1145,
+  "out_tokens": 48
+ },
+ {
+  "file": "filme_20.png",
+  "index": 2,
+  "img": "crops/filme_20_2.jpg",
+  "truth": "movie/27205",
+  "pipeline": "movie/27205",
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "Inception",
+   "original_title": "Inception",
+   "year": 2010,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 6225,
+  "tokens": 1165,
+  "out_tokens": 36
+ },
+ {
+  "file": "filme_20.png",
+  "index": 3,
+  "img": "crops/filme_20_3.jpg",
+  "truth": "movie/157336",
+  "pipeline": "movie/157336",
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "Interstellar",
+   "original_title": "Interstellar",
+   "year": 2014,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 793,
+  "tokens": 1165,
+  "out_tokens": 48
+ },
+ {
+  "file": "filme_10.png",
+  "index": 1,
+  "img": "crops/filme_10_1.png",
+  "truth": "movie/5255",
+  "pipeline": "movie/5255",
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "Der Polarexpress",
+   "original_title": "The Polar Express",
+   "year": 2004,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 1010,
+  "tokens": 1145,
+  "out_tokens": 51
+ },
+ {
+  "file": "filme_15.png",
+  "index": 1,
+  "img": "crops/filme_15_1.jpg",
+  "truth": "movie/604",
+  "pipeline": "movie/604",
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "Matrix Reloaded",
+   "original_title": "The Matrix Reloaded",
+   "year": 2003,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 840,
+  "tokens": 1165,
+  "out_tokens": 51
+ },
+ {
+  "file": "filme_18.png",
+  "index": 1,
+  "img": "crops/filme_18_1.png",
+  "truth": "movie/4695",
+  "pipeline": "movie/4695",
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "Pappa Ante Portas",
+   "original_title": "Pappa ante portas",
+   "year": 1991,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 901,
+  "tokens": 1145,
+  "out_tokens": 53
+ },
+ {
+  "file": "serien_14.png",
+  "index": 4,
+  "img": "crops/serien_14_4.jpg",
+  "truth": "tv/95350",
+  "pipeline": "tv/95350",
+  "guess": false,
+  "kind": "tv",
+  "answer": {
+   "title": "Lanterns",
+   "original_title": "Lanterns",
+   "year": 2025,
+   "type": "tv",
+   "certain": true
+  },
+  "ms": 1191,
+  "tokens": 1172,
+  "out_tokens": 36
+ },
+ {
+  "file": "filme_03.png",
+  "index": 2,
+  "img": "crops/filme_03_2.png",
+  "truth": "movie/334",
+  "pipeline": "movie/334",
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "Magnolia",
+   "original_title": "Magnolia",
+   "year": 1999,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 1017,
+  "tokens": 1145,
+  "out_tokens": 48
+ },
+ {
+  "file": "d1.png",
+  "index": 1,
+  "img": "crops/live_d1_1.jpg",
+  "truth": "movie/438631",
+  "pipeline": null,
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "Dune",
+   "original_title": "Dune",
+   "year": 2021,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 820,
+  "tokens": 1172,
+  "out_tokens": 48
+ },
+ {
+  "file": "h11.png",
+  "index": 2,
+  "img": "crops/live_h11_2.jpg",
+  "truth": "movie/693134",
+  "pipeline": null,
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "Dune: Part Two",
+   "original_title": "Dune: Part Two",
+   "year": 2024,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 802,
+  "tokens": 1172,
+  "out_tokens": 54
+ },
+ {
+  "file": "h9.png",
+  "index": 4,
+  "img": "crops/live_h9_4.jpg",
+  "truth": "movie/77930",
+  "pipeline": null,
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "Magic Mike",
+   "original_title": "Magic Mike",
+   "year": 2012,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 1031,
+  "tokens": 1145,
+  "out_tokens": 48
+ },
+ {
+  "file": "her.png",
+  "index": 1,
+  "img": "crops/live_her_1.jpg",
+  "truth": "movie/152601",
+  "pipeline": null,
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "her",
+   "original_title": "Her",
+   "year": 2013,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 1252,
+  "tokens": 1172,
+  "out_tokens": 46
+ },
+ {
+  "file": "dc.png",
+  "index": 0,
+  "img": "crops/live_dc_0.jpg",
+  "truth": "movie/752",
+  "pipeline": null,
+  "guess": false,
+  "kind": "movie",
+  "answer": {
+   "title": "V wie Vendetta",
+   "original_title": "V for Vendetta",
+   "year": 2005,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 706,
+  "tokens": 1172,
+  "out_tokens": 52
+ },
+ {
+  "file": "dc.png",
+  "index": 1,
+  "img": "crops/live_dc_1.jpg",
+  "truth": "movie/1081003",
+  "pipeline": null,
+  "guess": true,
+  "kind": "movie",
+  "answer": {
+   "title": "Supergirl: Woman of Tomorrow",
+   "original_title": "Supergirl: Woman of Tomorrow",
+   "year": 2026,
+   "type": "movie",
+   "certain": false
+  },
+  "ms": 786,
+  "tokens": 1172,
+  "out_tokens": 56
+ },
+ {
+  "file": "dc.png",
+  "index": 2,
+  "img": "crops/live_dc_2.jpg",
+  "truth": "movie/268",
+  "pipeline": null,
+  "guess": true,
+  "kind": "movie",
+  "answer": {
+   "title": "Batman",
+   "original_title": "Batman",
+   "year": 1989,
+   "type": "movie",
+   "certain": true
+  },
+  "ms": 2671,
+  "tokens": 1172,
+  "out_tokens": 46
+ }
+]

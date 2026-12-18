@@ -1,0 +1,29 @@
+name: Bug report
+description: A wrong or missing rating, or the app does not work
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: For a wrong or missing rating, name the film or series and add a screenshot of the row if you can.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Fire TV model and Fire OS version
+      placeholder: Fire TV Stick 4K (1st gen), Fire OS 6.2
+    validations:
+      required: true
+  - type: input
+    id: hbo
+    attributes:
+      label: HBO Max version and country
+      placeholder: 22.2.0.77, Germany
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Output of `adb logcat -d -s LenseDirect`
+      render: text

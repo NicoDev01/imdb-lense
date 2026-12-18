@@ -1,0 +1,560 @@
+[
+ {
+  "file": "serien_03.png",
+  "index": 1,
+  "img": "crops/serien_03_1.jpg",
+  "truth": "tv/250307",
+  "pipeline": null,
+  "guess": false,
+  "kind": "tv"
+ },
+ {
+  "file": "serien_04.png",
+  "index": 2,
+  "img": "crops/serien_04_2.jpg",
+  "truth": "tv/105",
+  "pipeline": "tv/105",
+  "guess": true,
+  "kind": "tv"
+ },
+ {
+  "file": "serien_06.png",
+  "index": 2,
+  "img": "crops/serien_06_2.jpg",
+  "truth": "tv/42282",
+  "pipeline": null,
+  "guess": false,
+  "kind": "tv"
+ },
+ {
+  "file": "serien_06.png",
+  "index": 4,
+  "img": "crops/serien_06_4.jpg",
+  "truth": "tv/60625",
+  "pipeline": null,
+  "guess": false,
+  "kind": "tv"
+ },
+ {
+  "file": "serien_07.png",
+  "index": 1,
+  "img": "crops/serien_07_1.jpg",
+  "truth": "tv/2673",
+  "pipeline": null,
+  "guess": false,
+  "kind": "tv"
+ },
+ {
+  "file": "serien_09.png",
+  "index": 0,
+  "img": "crops/serien_09_0.jpg",
+  "truth": "tv/100088",
+  "pipeline": null,
+  "guess": false,
+  "kind": "tv"
+ },
+ {
+  "file": "serien_09.png",
+  "index": 1,
+  "img": "crops/serien_09_1.jpg",
+  "truth": "tv/1891",
+  "pipeline": null,
+  "guess": false,
+  "kind": "tv"
+ },
+ {
+  "file": "serien_11.png",
+  "index": 0,
+  "img": "crops/serien_11_0.jpg",
+  "truth": "tv/1395",
+  "pipeline": "tv/95249",
+  "guess": true,
+  "kind": "tv"
+ },
+ {
+  "file": "serien_12.png",
+  "index": 2,
+  "img": "crops/serien_12_2.jpg",
+  "truth": "tv/116450",
+  "pipeline": null,
+  "guess": false,
+  "kind": "tv"
+ },
+ {
+  "file": "serien_16.png",
+  "index": 2,
+  "img": "crops/serien_16_2.jpg",
+  "truth": "tv/2612",
+  "pipeline": null,
+  "guess": false,
+  "kind": "tv"
+ },
+ {
+  "file": "serien_17.png",
+  "index": 0,
+  "img": "crops/serien_17_0.jpg",
+  "truth": "tv/95249",
+  "pipeline": "tv/95249",
+  "guess": true,
+  "kind": "tv"
+ },
+ {
+  "file": "serien_19.png",
+  "index": 0,
+  "img": "crops/serien_19_0.jpg",
+  "truth": null,
+  "pipeline": null,
+  "guess": false,
+  "kind": "tv"
+ },
+ {
+  "file": "serien_21.png",
+  "index": 1,
+  "img": "crops/serien_21_1.jpg",
+  "truth": null,
+  "pipeline": null,
+  "guess": false,
+  "kind": "tv"
+ },
+ {
+  "file": "serien_21.png",
+  "index": 4,
+  "img": "crops/serien_21_4.jpg",
+  "truth": null,
+  "pipeline": null,
+  "guess": false,
+  "kind": "tv"
+ },
+ {
+  "file": "filme_04.png",
+  "index": 2,
+  "img": "crops/filme_04_2.png",
+  "truth": "movie/933249",
+  "pipeline": null,
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "filme_06.png",
+  "index": 1,
+  "img": "crops/filme_06_1.png",
+  "truth": "movie/414906",
+  "pipeline": null,
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "filme_06.png",
+  "index": 4,
+  "img": "crops/filme_06_4.png",
+  "truth": "movie/1081003",
+  "pipeline": "movie/1081003",
+  "guess": true,
+  "kind": "movie"
+ },
+ {
+  "file": "filme_07.png",
+  "index": 2,
+  "img": "crops/filme_07_2.png",
+  "truth": "movie/252",
+  "pipeline": "movie/118",
+  "guess": true,
+  "kind": "movie"
+ },
+ {
+  "file": "filme_11.png",
+  "index": 2,
+  "img": "crops/filme_11_2.png",
+  "truth": "movie/6968",
+  "pipeline": null,
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "filme_14.png",
+  "index": 0,
+  "img": "crops/filme_14_0.png",
+  "truth": null,
+  "pipeline": null,
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "filme_14.png",
+  "index": 1,
+  "img": "crops/filme_14_1.png",
+  "truth": null,
+  "pipeline": null,
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "filme_14.png",
+  "index": 3,
+  "img": "crops/filme_14_3.png",
+  "truth": "movie/1356410",
+  "pipeline": null,
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "filme_14.png",
+  "index": 4,
+  "img": "crops/filme_14_4.png",
+  "truth": null,
+  "pipeline": null,
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "filme_16.png",
+  "index": 2,
+  "img": "crops/filme_16_2.png",
+  "truth": "movie/6435",
+  "pipeline": null,
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "filme_19.png",
+  "index": 2,
+  "img": "crops/filme_19_2.png",
+  "truth": "movie/6435",
+  "pipeline": null,
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "serien_10.png",
+  "index": 1,
+  "img": "crops/serien_10_1.jpg",
+  "truth": "tv/310133",
+  "pipeline": "tv/310133",
+  "guess": false,
+  "kind": "tv"
+ },
+ {
+  "file": "filme_11.png",
+  "index": 4,
+  "img": "crops/filme_11_4.png",
+  "truth": "movie/401905",
+  "pipeline": "movie/401905",
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "serien_05.png",
+  "index": 0,
+  "img": "crops/serien_05_0.jpg",
+  "truth": "tv/330784",
+  "pipeline": "tv/330784",
+  "guess": false,
+  "kind": "tv"
+ },
+ {
+  "file": "serien_17.png",
+  "index": 1,
+  "img": "crops/serien_17_1.jpg",
+  "truth": "tv/62704",
+  "pipeline": "tv/62704",
+  "guess": false,
+  "kind": "tv"
+ },
+ {
+  "file": "serien_09.png",
+  "index": 2,
+  "img": "crops/serien_09_2.jpg",
+  "truth": "tv/90812",
+  "pipeline": "tv/90812",
+  "guess": false,
+  "kind": "tv"
+ },
+ {
+  "file": "filme_07.png",
+  "index": 4,
+  "img": "crops/filme_07_4.png",
+  "truth": "movie/9340",
+  "pipeline": "movie/9340",
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "filme_05.png",
+  "index": 0,
+  "img": "crops/filme_05_0.png",
+  "truth": "movie/1547",
+  "pipeline": "movie/1547",
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "filme_06.png",
+  "index": 0,
+  "img": "crops/filme_06_0.png",
+  "truth": "movie/561",
+  "pipeline": "movie/561",
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "filme_01.png",
+  "index": 1,
+  "img": "crops/filme_01_1.png",
+  "truth": "movie/37799",
+  "pipeline": "movie/37799",
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "serien_14.png",
+  "index": 2,
+  "img": "crops/serien_14_2.jpg",
+  "truth": "tv/1621",
+  "pipeline": "tv/1621",
+  "guess": false,
+  "kind": "tv"
+ },
+ {
+  "file": "serien_07.png",
+  "index": 4,
+  "img": "crops/serien_07_4.jpg",
+  "truth": "tv/5920",
+  "pipeline": "tv/5920",
+  "guess": false,
+  "kind": "tv"
+ },
+ {
+  "file": "filme_07.png",
+  "index": 1,
+  "img": "crops/filme_07_1.png",
+  "truth": "movie/8844",
+  "pipeline": "movie/8844",
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "serien_02.png",
+  "index": 0,
+  "img": "crops/serien_02_0.jpg",
+  "truth": "tv/72748",
+  "pipeline": "tv/72748",
+  "guess": false,
+  "kind": "tv"
+ },
+ {
+  "file": "filme_01.png",
+  "index": 3,
+  "img": "crops/filme_01_3.png",
+  "truth": "movie/616",
+  "pipeline": "movie/616",
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "filme_03.png",
+  "index": 4,
+  "img": "crops/filme_03_4.png",
+  "truth": "movie/807",
+  "pipeline": "movie/807",
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "filme_16.png",
+  "index": 4,
+  "img": "crops/filme_16_4.png",
+  "truth": "movie/4348",
+  "pipeline": "movie/4348",
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "filme_13.png",
+  "index": 1,
+  "img": "crops/filme_13_1.jpg",
+  "truth": "movie/120",
+  "pipeline": "movie/120",
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "filme_04.png",
+  "index": 4,
+  "img": "crops/filme_04_4.png",
+  "truth": "movie/493100",
+  "pipeline": "movie/493100",
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "serien_17.png",
+  "index": 4,
+  "img": "crops/serien_17_4.jpg",
+  "truth": "tv/61014",
+  "pipeline": "tv/61014",
+  "guess": false,
+  "kind": "tv"
+ },
+ {
+  "file": "serien_15.png",
+  "index": 2,
+  "img": "crops/serien_15_2.jpg",
+  "truth": "tv/71728",
+  "pipeline": "tv/71728",
+  "guess": false,
+  "kind": "tv"
+ },
+ {
+  "file": "serien_08.png",
+  "index": 1,
+  "img": "crops/serien_08_1.jpg",
+  "truth": "tv/271053",
+  "pipeline": "tv/271053",
+  "guess": false,
+  "kind": "tv"
+ },
+ {
+  "file": "serien_20.png",
+  "index": 3,
+  "img": "crops/serien_20_3.jpg",
+  "truth": "tv/202284",
+  "pipeline": "tv/202284",
+  "guess": false,
+  "kind": "tv"
+ },
+ {
+  "file": "filme_17.png",
+  "index": 2,
+  "img": "crops/filme_17_2.png",
+  "truth": "movie/289",
+  "pipeline": "movie/289",
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "filme_20.png",
+  "index": 2,
+  "img": "crops/filme_20_2.jpg",
+  "truth": "movie/27205",
+  "pipeline": "movie/27205",
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "filme_20.png",
+  "index": 3,
+  "img": "crops/filme_20_3.jpg",
+  "truth": "movie/157336",
+  "pipeline": "movie/157336",
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "filme_10.png",
+  "index": 1,
+  "img": "crops/filme_10_1.png",
+  "truth": "movie/5255",
+  "pipeline": "movie/5255",
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "filme_15.png",
+  "index": 1,
+  "img": "crops/filme_15_1.jpg",
+  "truth": "movie/604",
+  "pipeline": "movie/604",
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "filme_18.png",
+  "index": 1,
+  "img": "crops/filme_18_1.png",
+  "truth": "movie/4695",
+  "pipeline": "movie/4695",
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "serien_14.png",
+  "index": 4,
+  "img": "crops/serien_14_4.jpg",
+  "truth": "tv/95350",
+  "pipeline": "tv/95350",
+  "guess": false,
+  "kind": "tv"
+ },
+ {
+  "file": "filme_03.png",
+  "index": 2,
+  "img": "crops/filme_03_2.png",
+  "truth": "movie/334",
+  "pipeline": "movie/334",
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "d1.png",
+  "index": 1,
+  "img": "crops/live_d1_1.jpg",
+  "truth": "movie/438631",
+  "pipeline": null,
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "h11.png",
+  "index": 2,
+  "img": "crops/live_h11_2.jpg",
+  "truth": "movie/693134",
+  "pipeline": null,
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "h9.png",
+  "index": 4,
+  "img": "crops/live_h9_4.jpg",
+  "truth": "movie/77930",
+  "pipeline": null,
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "her.png",
+  "index": 1,
+  "img": "crops/live_her_1.jpg",
+  "truth": "movie/152601",
+  "pipeline": null,
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "dc.png",
+  "index": 0,
+  "img": "crops/live_dc_0.jpg",
+  "truth": "movie/752",
+  "pipeline": null,
+  "guess": false,
+  "kind": "movie"
+ },
+ {
+  "file": "dc.png",
+  "index": 1,
+  "img": "crops/live_dc_1.jpg",
+  "truth": "movie/1081003",
+  "pipeline": null,
+  "guess": true,
+  "kind": "movie"
+ },
+ {
+  "file": "dc.png",
+  "index": 2,
+  "img": "crops/live_dc_2.jpg",
+  "truth": "movie/268",
+  "pipeline": null,
+  "guess": true,
+  "kind": "movie"
+ }
+]

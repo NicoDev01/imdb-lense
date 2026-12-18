@@ -1,0 +1,26 @@
+# Keys
+.env
+.env.*
+!.env.example
+local.properties
+
+# Build
+.gradle/
+build/
+
+# Evaluation: HBO artwork and the downloaded catalog
+eval/screens/
+eval/crops/
+eval/catalog.json
+__pycache__/
+
+# Earlier PC-based prototype, local only
+archive/
+
+# Editors and tools
+.idea/
+.vscode/
+.history/
+.ruff_cache/
+*.iml
+.DS_Store
